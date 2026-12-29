@@ -8,8 +8,29 @@ Top-down combat racer with eight power-ups. Beta build with car classes, race ev
 
 **Play it:** https://pocket-powerup-racer-9.vercel.app
 
-
 ![pocket-powerup-racer-9 Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, sim.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["tint, trace, gap, building"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Features
 
