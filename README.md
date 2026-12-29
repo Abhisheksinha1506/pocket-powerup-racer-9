@@ -8,6 +8,9 @@ Top-down combat racer with eight power-ups. Beta build with car classes, race ev
 
 **Play it:** https://pocket-powerup-racer-9.vercel.app
 
+
+![pocket-powerup-racer-9 Architecture](docs/architecture.svg)
+
 ## Features
 
 - **AI field** — opponents steer toward a lookahead point on
